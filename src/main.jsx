@@ -116,7 +116,7 @@ createRoot(document.getElementById("root")).render(
             <span className="tag">Shopping Cart / Quantity Manager</span>
             <h2>
               Where it's used: E-commerce carts, invoice builders, subscription
-              seat selectors.
+              seat selectorssssssssss.
             </h2>
           </div>
           <ShoppingCart />
