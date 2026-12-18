@@ -129,7 +129,7 @@ createRoot(document.getElementById("root")).render(
             </span>
             <h2>
               Where it's used: Dark/light mode, remembering sidebar collapsed
-              state, saving draft form inputs.
+              state, saving draft form inputs...............
             </h2>
           </div>
           <ThemeToggle />
